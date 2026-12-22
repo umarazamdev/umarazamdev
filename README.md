@@ -7,9 +7,10 @@
 <sub>BSCS @ University of the Punjab</sub>
 <br><br>
 <a href="https://hantalyze.com/"><img src="https://img.shields.io/badge/Hantalyze-000000?style=for-the-badge&logo=rocket&logoColor=39D353" alt="Hantalyze"></a>
-<a href="https://umarazam.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://umarazam.com/"><img src="https://img.shields.io/badge/Portfolio-umarazam.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Umar Azam portfolio website"></a>
 <a href="https://linkedin.com/in/umarazamdev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://facebook.com/umarazamdev"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+<a href="https://www.instagram.com/umarazamdev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 <a href="mailto:umaarazaam@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/umarazamdev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <br>
@@ -25,10 +26,11 @@
 | 🏢 **CO-FOUNDER** | **[Hantalyze](https://hantalyze.com/)** |
 | 🎯 **ROLE** | **Product Lead** |
 | 🚀 **BUILDING** | **Pharmacy POS & SaaS Platform (Production Phase) • Dukanlo (POS)** |
-| 📦 **SHIPPED** | **HNH Humanity Platform • SmartMart • APS School & College Kharian** |
+| 📦 **SHIPPED** | **University of the Punjab (Jhelum & Gujranwala Campus) • Humanity in Natural Hands • SmartMart • Chick N Chunks • The Scott Science College • APS School & College Kharian** |
 | ⚡ **FOCUS** | **Mobile App, Full-Stack & Product Architecture** |
 | 🛠️ **TECH** | **React Native, React, Next.js, TypeScript, Node.js, MongoDB** |
 | 📍 **BASED IN** | **Gujranwala, Pakistan** |
+| 🌐 **PORTFOLIO** | **[umarazam.com](https://umarazam.com/)** |
 
 </div>
 
@@ -44,16 +46,27 @@ My engineering core revolves around cross-platform mobile app development with *
 
 I build AI-natively — integrating advanced CLI coding agents, AI development environments, and LLM orchestration workflows (**Claude Code**, **Codex CLI**, **Gemini CLI**, **OpenCode**, **Cursor**, **Windsurf**, and **MCP**) for accelerated software research, architecture planning, automated testing, and rapid debugging.
 
+You can read the case studies for my work at **[umarazam.com](https://umarazam.com/)**.
+
 ---
 
 ## 🚀 Building Hantalyze
 
-I co-founded **[Hantalyze](https://hantalyze.com/)**, a software and digital solutions company focused on building modern software products, web platforms, mobile applications, custom business software, and AI automation solutions.
+I co-founded **[Hantalyze](https://hantalyze.com/)** with **Abdul Hanan** (Co-Founder & CEO). It is a software and digital solutions company focused on building modern software products, web platforms, mobile applications, custom business software, and AI automation solutions.
 
 As **Product Lead**, I drive product ideas from initial concept to deployment through structured product planning, technical implementation, UX direction, and quality delivery.
 
 > **Official Slogan:** *Build. Automate. Analyze. Grow.*  
 > 🔗 **Website:** [hantalyze.com](https://hantalyze.com/)
+
+### What I Work On
+
+| Area | What it covers |
+| :--- | :--- |
+| 🧭 **Product planning** | Mapping the key user journey, testing assumptions and deciding what belongs in the first release |
+| 📱 **Mobile applications** | React Native apps with account access, notifications and a repeatable Android release process |
+| 🌐 **Web platforms** | Public websites and staff dashboards built with Next.js and React |
+| ⚙️ **Backend systems** | APIs, access rules and automated tests for checkout, inventory and account recovery |
 
 ---
 
@@ -98,6 +111,8 @@ Built with **React Native 0.87** (New Architecture, React 19, TypeScript), **Nod
 - **Enterprise Security & Reliability**: Refresh-token rotation with family-level reuse detection, TOTP 2FA (`otplib`), hardware Keychain token storage, biometric app-lock, Android `FLAG_SECURE`, idempotency keys (`Idempotency-Key` middleware), cumulative-return guards, and Cloudinary + Firebase FCM push notifications.
 - **Quality & Automated Testing**: 80+ integration and smoke test checks (`supertest` + `mongodb-memory-server`) validating multi-tenancy, RBAC, 2FA, idempotency, and financial integrity.
 
+📖 **[Read the Case Study](https://umarazam.com/projects/pharmacy-pos)**
+
 <br>
 
 ### 🩸 Humanity in Natural Hands (HNH Humanity Platform)
@@ -109,11 +124,11 @@ Built with **Next.js 16**, **React**, **TypeScript**, **Express.js**, **MongoDB 
 - **Dynamic CMS & Alert Provider**: Versioned JSON content engine in MongoDB (`ContentProvider`), instant client hydration, and live emergency red alert banner management across all site pages.
 - **Campaigns, Donors & Media Pipeline**: Humanitarian campaign funding tracker, volunteer onboarding workflows, and secure media ingestion pipeline (Multer + Cloudinary CDN stream).
 
-🔗 **[Visit Live Platform](https://humanityinnaturalhands.vercel.app/)**
+🔗 **[Visit Live Platform](https://humanityinnaturalhands.vercel.app/)** &nbsp;•&nbsp; 📖 **[Read the Case Study](https://umarazam.com/projects/humanity)**
 
 <br>
 
-### 📱 Dukanlo — POS App for Shopkeepers *(IN DEVELOPMENT)*
+### 📱 Dukanlo — POS App for Shopkeepers *(LAUNCH READY)*
 > **Modern Point-of-Sale Solution for Pakistani Retailers**
 
 Built with **React Native**, **Supabase**, **TypeScript**, and **ESC/POS Printer Integrations**.
@@ -122,6 +137,9 @@ Built with **React Native**, **Supabase**, **TypeScript**, and **ESC/POS Printer
 - **Retail Operations:** Engineered POS workflows for shop management, inventory billing, and item cataloging.
 - **Hardware Integration:** Integrated direct 58mm Bluetooth ESC/POS thermal printer receipt printing.
 - **Platform:** Native Android builds optimized for handheld shopkeeper devices.
+- **Launch Readiness:** Joined the Dukanlo team to correct retail business logic, improve checkout usability with HCI principles, and strengthen security before launch.
+
+📖 **[Read the Case Study](https://umarazam.com/projects/dukanlo)**
 
 <br>
 
@@ -135,7 +153,7 @@ Built with **React Native**, **TypeScript**, **Node.js**, **Express**, and **Mon
 - **Analytics & Admin:** Custom dashboards for seller payout calculations and admin moderation controls.
 - **Quality & CI/CD:** Backed by automated testing (**Jest** & **Supertest**) and automated **GitHub Actions CI** pipelines for signed APK builds.
 
-🔗 **[Download Android APK (v1)](https://tinyurl.com/smartmartv1)**
+🔗 **[Download Android APK (v1)](https://tinyurl.com/smartmartv1)** &nbsp;•&nbsp; 📖 **[Read the Case Study](https://umarazam.com/projects/smartmart)**
 
 <br>
 
@@ -148,7 +166,85 @@ Built with **React**, **TypeScript**, **Vite**, **Tailwind CSS**, and **shadcn/u
 - **Role-Based Admin Dashboard:** Integrated authentication system with custom admin portal for content management.
 - **Interactive UI Components:** Custom Hero image sliders, animated statistic counters, and real-time news ticker.
 
-🔗 **[Visit Live Website](https://apsaccsgak.vercel.app/)**
+🔗 **[Visit Live Website](https://apsacsgak.vercel.app/)** &nbsp;•&nbsp; 📖 **[Read the Case Study](https://umarazam.com/projects/aps-school-college)**
+
+<br>
+
+### 🎓 University of the Punjab, Jhelum Campus
+> **Campus Website & Content Management System**
+
+**Role:** CMS development, UX & SEO
+
+- **Content Management:** Built the CMS for campus staff and refined the business rules behind content updates.
+- **UX & Navigation:** Improved layouts, navigation and interaction feedback using HCI principles.
+- **Security & SEO:** Worked on security improvements and search optimization for public campus information.
+
+🔗 **[Visit Live Website](https://pujc.edu.pk/)** &nbsp;•&nbsp; 📖 **[Read the Case Study](https://umarazam.com/projects/pujc)**
+
+<br>
+
+### 🏛️ University of the Punjab, Gujranwala Campus
+> **Campus Website Covering Six Departments, Degree Programs & Admissions**
+
+**Role:** CMS development, UX & SEO
+
+- **Content Management:** Built the CMS and improved the logic that connects administrative updates to student-facing information.
+- **UX & Navigation:** Refined page hierarchy so applicants can compare programs, eligibility criteria, fees and merit lists.
+- **Security & SEO:** Contributed security enhancements and optimized campus pages for search engines.
+
+🔗 **[Visit Website](https://pugc-hantalyze.vercel.app/)** &nbsp;•&nbsp; 📖 **[Read the Case Study](https://umarazam.com/projects/pugc)**
+
+<br>
+
+### 🍔 Chick N Chunks
+> **Mobile-First Restaurant Website in Gujranwala**
+
+Built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**.
+
+- **Menu:** Category filters, dish search and one-tap cart additions.
+- **Saved Choices:** Favorites and cart contents stay in the browser.
+- **Checkout:** Delivery and takeaway options with an order summary.
+
+🔗 **[Visit Live Website](https://chicknchunks.vercel.app/)** &nbsp;•&nbsp; 📖 **[Read the Case Study](https://umarazam.com/projects/chick-n-chunks)**
+
+<br>
+
+### 👗 EELLAA Studio
+> **Children’s Fashion E-Commerce Website**
+
+**Focus:** E-commerce, catalog search, cart persistence, and checkout UX.
+
+- **Catalog:** New arrivals, category browsing and direct catalog search.
+- **Cart:** Shoppers choose whether to remember the cart for a future visit.
+- **Checkout:** Guest checkout flow with cash on delivery.
+
+🔗 **[Visit Website](https://eellaa-studio.vercel.app/)** &nbsp;•&nbsp; 📖 **[Read the Case Study](https://umarazam.com/projects/eellaa-studio)**
+
+<br>
+
+### 🔬 The Scott Science College
+> **College Website for Programs, Faculty & Admissions**
+
+**Focus:** Higher education web platform.
+
+- **Academics:** Academic programs and a faculty directory.
+- **Admissions:** Admissions guidance and searchable FAQs.
+- **Campus Updates:** Campus news and career opportunities.
+
+🔗 **[Visit Live Website](https://the-scott-science-college.vercel.app/)** &nbsp;•&nbsp; 📖 **[Read the Case Study](https://umarazam.com/projects/scott)**
+
+<br>
+
+### 🛵 FoodOnRoute *(CONCEPT)*
+> **GPS Food Delivery App Concept**
+
+Built with **React**, **TypeScript**, **Vite**, **Zustand**, **React Map GL**, and **Framer Motion**.
+
+- **Flexible Delivery:** Orders to current or scheduled GPS coordinates.
+- **Discovery:** Nearby restaurants and menus.
+- **Tracking:** Order tracking on an interactive map.
+
+📖 **[Read the Case Study](https://umarazam.com/projects/foodonroute)**
 
 ---
 
@@ -203,9 +299,12 @@ Open to meaningful technical discussions, product collaborations, and software e
 | Channel | Link |
 | :--- | :--- |
 | 🚀 **Hantalyze** | [hantalyze.com](https://hantalyze.com/) |
-| 🌐 **Portfolio** | [umarazam.vercel.app](https://umarazam.vercel.app/) |
+| 🌐 **Portfolio** | [umarazam.com](https://umarazam.com/) |
+| 📄 **Resume** | [umarazam.com/resume.pdf](https://umarazam.com/resume.pdf) |
 | 👔 **LinkedIn** | [linkedin.com/in/umarazamdev](https://linkedin.com/in/umarazamdev) |
 | 📘 **Facebook** | [facebook.com/umarazamdev](https://facebook.com/umarazamdev) |
+| 📸 **Instagram** | [instagram.com/umarazamdev](https://www.instagram.com/umarazamdev) |
+| ✉️ **Work Email** | [contact@umarazam.com](mailto:contact@umarazam.com) |
 | 📧 **Email** | [umaarazaam@gmail.com](mailto:umaarazaam@gmail.com) |
 | 🐙 **GitHub** | [github.com/umarazamdev](https://github.com/umarazamdev) |
 
