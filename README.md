@@ -11,7 +11,7 @@
 <a href="https://linkedin.com/in/umarazamdev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://facebook.com/umarazamdev"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
 <a href="https://www.instagram.com/umarazamdev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="mailto:umaarazaam@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="mailto:contact@umarazam.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/umarazamdev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <br>
 <img src="https://komarev.com/ghpvc/?username=umarazamdev&style=flat-square&color=39d353&label=Profile+Views" alt="Profile Views">
@@ -304,8 +304,7 @@ Open to meaningful technical discussions, product collaborations, and software e
 | 👔 **LinkedIn** | [linkedin.com/in/umarazamdev](https://linkedin.com/in/umarazamdev) |
 | 📘 **Facebook** | [facebook.com/umarazamdev](https://facebook.com/umarazamdev) |
 | 📸 **Instagram** | [instagram.com/umarazamdev](https://www.instagram.com/umarazamdev) |
-| ✉️ **Work Email** | [contact@umarazam.com](mailto:contact@umarazam.com) |
-| 📧 **Email** | [umaarazaam@gmail.com](mailto:umaarazaam@gmail.com) |
+| 📧 **Email** | [contact@umarazam.com](mailto:contact@umarazam.com) |
 | 🐙 **GitHub** | [github.com/umarazamdev](https://github.com/umarazamdev) |
 
 ---
